@@ -1,5 +1,6 @@
-### **Questions**
+#Questions
+
 <img width="1491" height="664" alt="Screenshot 2026-06-11 214719" src="https://github.com/user-attachments/assets/30880cf8-9ca6-4f3b-b594-b4cc815a9710" />
-### Problem Definition (Objective)
+#Problem Definition (Objective)
 
 To design and develop a compact and user-friendly automatic fish food feeder that can accurately dispense hygienic portions of fish food at scheduled time intervals. The device should be easily mountable on standard aquarium tanks and allow adjustable portion control for feeding fish 2–3 times per day. The system should operate continuously for at least 7 days without refilling, be powered by a low-power DC supply or battery with backup, and provide alerts when the food level is low or when dispensing fails. The feeder should also prevent operation when the tank lid is open or when the food container is empty, while ensuring moisture protection to maintain the quality of the stored fish food. The total cost of the system should not exceed Rs. 3000, and the overall device size should be within 1 cubic foot.
